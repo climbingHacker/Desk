@@ -220,7 +220,7 @@ figcaption {
     height: 350px;
     padding-top: 10px;
     background-color: #00298f;
-    background-image: url("https://www.transparenttextures.com/patterns/purty-wood.png");
+    background-image: url("./purty-wood.png");
     transition: 0.6s;
 }
 #bottom-drawer:hover {
